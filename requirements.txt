@@ -1,0 +1,17 @@
+pystac-client
+planetary-computer
+odc-stac
+xarray
+rioxarray
+netCDF4
+matplotlib
+geopandas
+numpy
+cdsapi
+dask
+eumdac
+satpy
+zarr
+fsspec
+pysteps
+opencv-python

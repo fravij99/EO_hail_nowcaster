@@ -1,4 +1,4 @@
-# EO Climate Prevision - Hail Nowcasting ⛈️📡
+# EO Climate Prevision - Hail Nowcasting 
 
 Questo progetto punta allo sviluppo di un sistema di **nowcasting probabilistico per la grandine a brevissimo termine (1-2 ore)**, sfruttando la fusione di dati Earth Observation (EO) multimodali e modellazione spazio-temporale.
 
